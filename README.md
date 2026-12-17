@@ -63,7 +63,7 @@ All of the above are **subject to formal agreements**. Nothing in this repositor
 
 ## Contact
 
-Commercial contact: to be announced.
+Commercial contact: [vittoriachatbot@gmail.com](mailto:vittoriachatbot@gmail.com)
 
 ## Notice
 
