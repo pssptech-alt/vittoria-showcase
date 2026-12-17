@@ -63,7 +63,7 @@ Tudo o que precede está **sujeito a formalização contratual**. Nada neste rep
 
 ## Contato
 
-Contato comercial: a divulgar.
+Contato comercial: [vittoriachatbot@gmail.com](mailto:vittoriachatbot@gmail.com)
 
 ## Aviso
 
